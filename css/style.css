@@ -1,0 +1,121 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  padding: 40px;
+}
+
+h2 {
+  color: #333;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 200px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.income { border-left: 5px solid green; }
+.expense { border-left: 5px solid red; }
+.balance { border-left: 5px solid blue; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+}
+
+
+.header {
+  background: #4e54c8;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header button {
+  background: white;
+  color: #4e54c8;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.cards {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card-box {
+  flex: 1;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.card-box h3 {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.card-box p {
+  font-size: 24px;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.income p { color: green; }
+.expense p { color: red; }
+.balance p { color: #4e54c8; }
+
+/* Content */
+.content {
+  padding: 20px;
+}
+
+.form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 400px;
+}
+
+.form input,
+.form select,
+.form button {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+}
+
+.form button {
+  background: #4e54c8;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+

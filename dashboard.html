@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Money Manager Dashboard</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+
+<div class="header">
+  <h2>Money Manager</h2>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="cards">
+  <div class="card-box income">
+    <h3>Total Income</h3>
+    <p id="totalIncome">₹0</p>
+  </div>
+  <div class="card-box expense">
+    <h3>Total Expense</h3>
+    <p id="totalExpense">₹0</p>
+  </div>
+  <div class="card-box balance">
+    <h3>Balance</h3>
+    <p id="balance">₹0</p>
+  </div>
+</div>
+
+<h3>Add Transaction</h3>
+<div class="form">
+  <select id="type">
+    <option value="">Select Type</option>
+    <option value="INCOME">Income</option>
+    <option value="EXPENSE">Expense</option>
+  </select>
+
+  <input type="number" id="amount" placeholder="Amount">
+  <input type="text" id="category" placeholder="Category">
+
+  <select id="division">
+    <option value="">Select Division</option>
+    <option value="PERSONAL">Personal</option>
+    <option value="OFFICE">Office</option>
+  </select>
+
+  <select id="account">
+    <option value="">Select Account</option>
+    <option value="CASH">CASH</option>
+    <option value="BANK">BANK</option>
+    <option value="WALLET">WALLET</option>
+  </select>
+
+  <input type="text" id="description" placeholder="Description">
+  <button onclick="addTransaction()">Save</button>
+</div>
+
+<div class="view-toggle">
+  <button id="view-ALL" class="active" onclick="setView('ALL')">All</button>
+  <button id="view-WEEK" onclick="setView('WEEK')">Week</button>
+  <button id="view-MONTH" onclick="setView('MONTH')">Month</button>
+  <button id="view-YEAR" onclick="setView('YEAR')">Year</button>
+</div>
+<input type="hidden" id="viewType" value="ALL">
+
+<div class="filters">
+  <input type="date" id="fromDate">
+  <input type="date" id="toDate">
+  <input type="text" id="filterCategory" placeholder="Search category">
+  <select id="filterDivision">
+    <option value="">All Divisions</option>
+    <option value="PERSONAL">Personal</option>
+    <option value="OFFICE">Office</option>
+  </select>
+  <button onclick="applyFilters()">Apply</button>
+  <button onclick="clearFilters()">Clear</button>
+</div>
+
+<h3>Accounts</h3>
+<table id="accountsTable" border="1">
+  <thead>
+    <tr>
+      <th>Account</th>
+      <th>Balance</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<h3>Transfer Amount</h3>
+<div class="form">
+  <select id="fromAccount"></select>
+  <select id="toAccount"></select>
+  <input type="number" id="transferAmount" placeholder="Amount">
+  <input type="text" id="transferNote" placeholder="Note">
+  <button onclick="transferAmount()">Transfer</button>
+</div>
+
+<h3>Transactions</h3>
+<table id="transactionsTable" border="1">
+  <thead>
+    <tr>
+      <th>Date</th>
+      <th>Type</th>
+      <th>Amount</th>
+      <th>Category</th>
+      <th>Division</th>
+      <th>Description</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<div id="notification" class="notification hidden"></div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
