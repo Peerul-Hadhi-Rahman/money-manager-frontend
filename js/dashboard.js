@@ -20,7 +20,8 @@ function addTransaction() {
     return;
   }
 
-  fetch("http://localhost:1311/transactions", {
+  fetch(`${API_BASE_URL}/transactions`
+, {
     method: "POST",
     headers: {
       "Content-Type": "application/json",
@@ -37,7 +38,8 @@ function addTransaction() {
 
 
 function loadTransactions() {
-  fetch("http://localhost:1311/transactions", {
+  fetch(`${API_BASE_URL}/transactions`
+, {
     headers: {
       Authorization: "Bearer " + localStorage.getItem("jwt")
     }
@@ -184,7 +186,8 @@ async function transferAmount() {
 
   const amt = Number(transferAmountEl.value);
 
-  await fetch("http://localhost:1311/transactions", {
+  await fetch(`${API_BASE_URL}/transactions`
+, {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: "Bearer " + localStorage.getItem("jwt") },
     body: JSON.stringify({
@@ -193,7 +196,8 @@ async function transferAmount() {
     })
   });
 
-  await fetch("http://localhost:1311/transactions", {
+  await fetch(`${API_BASE_URL}/transactions`
+, {
     method: "POST",
     headers: { "Content-Type": "application/json", Authorization: "Bearer " + localStorage.getItem("jwt") },
     body: JSON.stringify({
